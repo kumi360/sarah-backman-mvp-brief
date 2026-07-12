@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://kumi360.github.io/sarah-backman-mvp-brief/sitemap.xml
